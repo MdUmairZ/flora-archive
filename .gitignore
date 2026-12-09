@@ -1,0 +1,14 @@
+/build/
+/target/
+/mysql-data/
+/.agents/
+.env
+.env.*
+!.env.example
+*.class
+*.war
+*.log
+/src/main/webapp/WEB-INF/classes/
+/src/main/webapp/WEB-INF/lib/*.jar
+/src/main/webapp/images/flowers/*
+!/src/main/webapp/images/flowers/.gitkeep
