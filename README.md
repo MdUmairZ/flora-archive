@@ -128,7 +128,10 @@ The seeded researcher account is for local classroom demos. Uploaded images are 
 
 ## Project team
 
-- Mohammad Hassan
-- Mohammad Muneeb
-- Mohammad Umair Z
-- Mohammed Zayid Khan
+| Team Member | Contribution |
+| :--- | :--- |
+| **Mohammed Hassaan** | **Frontend:** Styled with Bootstrap 5 and JavaScript, using Chart.js to render catalog analytics. |
+| **Mohammad Muneeb** | |
+| **Mohammad Umair Z** | |
+| **Mohammed Zayid Khan** | |
+
