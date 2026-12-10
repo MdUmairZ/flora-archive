@@ -121,7 +121,14 @@ Open [http://localhost:8080/Flower_species/](http://localhost:8080/Flower_specie
 
 1. Search for **Lotus**, open its profile, and check its family, habitats, and tags.
 2. Open **Analytics** to see how the catalog is distributed across classifications.
-3. Sign in locally with **`researcher@flowers.local`** and **`ChangeMe123!`**.
+3. Sign in with the researcher account created during your local database setup.
 4. Create a test flower, attach a classification, edit the record, and delete it. Return to search to confirm the record has disappeared.
 
 The seeded researcher account is for local classroom demos. Uploaded images are stored in the exploded Tomcat app directory, so copy them out before redeploying if you want to keep them.
+
+## Project team
+
+- Mohammad Hassan
+- Mohammad Muneeb
+- Mohammad Umair Z
+- Mohammad Zaid Khan
