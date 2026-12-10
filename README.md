@@ -131,4 +131,4 @@ The seeded researcher account is for local classroom demos. Uploaded images are 
 - Mohammad Hassan
 - Mohammad Muneeb
 - Mohammad Umair Z
-- Mohammad Zaid Khan
+- Mohammed Zayid Khan
