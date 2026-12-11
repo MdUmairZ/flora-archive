@@ -132,6 +132,6 @@ The seeded researcher account is for local classroom demos. Uploaded images are 
 | :--- | :--- |
 | **Mohammed Hassaan** | **Frontend:** Styled with Bootstrap 5 and JavaScript, using Chart.js to render catalog analytics. |
 | **Mohammad Muneeb** | |
-| **Mohammad Umair Z** | |
+| **Mohammad Umair Z** | Prepared seed data, supported catalog browsing, and checked that analytics matched the database |
 | **Mohammed Zayid Khan** | |
 
