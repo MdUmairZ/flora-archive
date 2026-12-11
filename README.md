@@ -131,7 +131,7 @@ The seeded researcher account is for local classroom demos. Uploaded images are 
 | Team Member | Contribution |
 | :--- | :--- |
 | **Mohammed Hassaan** | **Frontend:** Styled with Bootstrap 5 and JavaScript, using Chart.js to render catalog analytics. |
-| **Mohammad Muneeb** | |
+| **Mohammad Muneeb** | Helped connect researcher forms to the backend and tested adding, editing, and deleting records. |
 | **Mohammad Umair Z** | |
 | **Mohammed Zayid Khan** | |
 
